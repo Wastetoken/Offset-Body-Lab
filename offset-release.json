@@ -1,6 +1,6 @@
 {
   "source": "Wastetoken/Offset-Works",
-  "commit": "26d9781dd78b93dfe5faa339bebdeb22fb64e975",
+  "commit": "d1bfc6e5b26b7ef664a613114c0f18d5b671952f",
   "app": "body",
   "files": {
     "index.html": "4f9c1b1c7b6dc1b2a5be1a5df36e3d8b98f345c9eb374fc7c3ea9b964816373b",
@@ -9,7 +9,7 @@
     "shared/mobile.js": "484a13606104a5acd275e7fb18569f0c2b0c570b2e874e2f6b29059563e91cd5",
     "shared/photo-studio-LICENSE.txt": "f02531658928f7c4ff4d1a298ef91b2938302907c20c2fe9171702398d5d660f",
     "shared/photo-studio.hdr": "6ef28f78bc80056ef6fc4d15c5e730be81b61a3c7ae48bc5d8d33dc522d2b1de",
-    "shared/photo.js": "6f22082fe50e59375abe6c2ded95b484d266bf28c54429540f5acea12d3629bd",
+    "shared/photo.js": "0ab7d4ce73a3345edf9f5801a0f2db17919d529edb184ddfbd760cc70d716114",
     "vendor/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
     "vendor/manifold.js": "9219875177004a22843907ab8614dcc90f92e615f875a3d92d4ee928c0d6a56d",
     "vendor/manifold.wasm": "9d749c9e04e6c2af502f2748b4f2fc667e10ecb10ed04ecd63148d8a8f001695"
