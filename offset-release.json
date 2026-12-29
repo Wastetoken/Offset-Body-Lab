@@ -1,9 +1,9 @@
 {
   "source": "Wastetoken/Offset-Works",
-  "commit": "1fc78d4573fa4006d8d407f1f071c2ab8c616ce8",
+  "commit": "1f5f6b11fe4bef165d95075b9beccb70d7a87386",
   "app": "body",
   "files": {
-    "index.html": "6397c3f7a3b797fc6897a2daf4b7cf871a455d1d140ab82dcaa3a244a295557a",
+    "index.html": "b62c15905b39b986a633f49f1dd8e1e8ce3133263c76ea4fce5791f6d12bd983",
     "shared/bridge.js": "5ef47547478f9bb2b256e8f030ae50c87d6e0ed2ef264c637e66693b20b6846a",
     "shared/diagnostics.js": "d338101d49d9559d9889932ab8d1d017e3a95b8a1d6a74ffb2c6ee4e907cd13f",
     "shared/mobile.css": "c71e649282234119a267bd12d4f18bf7627bd3187eb5ca115fbb900c799878ad",
